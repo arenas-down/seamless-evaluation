@@ -1,0 +1,40 @@
+Operator 24 · Windows x64 · EN / PT-BR
+PRIVATE LOCAL ACCEPTANCE   |   ACEITE LOCAL PRIVADO
+
+Scope / Escopo
+A clean synthetic profile on the build PC. Loopback HTTP and in-process requests with synthetic HTTPS origins. The public OAuth SDK and protected gateway, mission controller, SQLite, native event broker, ASGI host, one-turn dispatch guard and review code are the compiled modules. Only the two remote recipients, DNS answers for the webhook and the routine HTTPS transport are fixtures. The runner uses the EXE entry point. No external model session or billed provider request.
+
+Perfil descartável vazio no PC da compilação. HTTP em loopback e requisições no processo com origens HTTPS fictícias. SDK OAuth, gateway protegido, controlador, SQLite, broker de eventos, host ASGI, reserva única e revisão usam os módulos compilados. Dois receptores, resolução do webhook e transporte HTTPS da rotina são simulados. Entrada pelo executável. Zero sessão de modelo ou disparo de provedor.
+
+Results / Resultados
+
+PASS 01  Install under a fresh LOCALAPPDATA root. Hashed wheels staged offline, isolated Python runtime and check. A second check gets a new temporary database. Startup uses Windows CPython 3.12 x64. Normal install from the extracted ZIP also passed with hashed wheels available in the local pip cache. A different PC and an uncached network download remain open.
+         Instalação em LOCALAPPDATA novo com wheels locais verificados por hash, runtime isolado e check. Cada teste inicia um banco novo. Windows CPython 3.12 x64. O install padrão no ZIP extraído também passou com pacotes no cache do pip. O download sem cache e um segundo computador seguem pendentes.
+
+PASS 02  run in an interactive Windows console with a reserved synthetic hostname and callback. Host self-probe GET /healthz on 127.0.0.1 passed. status reported zero subscriptions and evidence. An attempted send stopped at the OAuth gate before the HTTPS probe, routine URL and token. stop exited with code 0.
+         run em terminal Windows interativo com nome de máquina e retorno fictícios. Autoverificação em loopback passou. status indicou zero inscrições e evidências. send parou antes da consulta externa e de pedir o endereço e o token. stop saiu com código 0.
+
+PASS 03  check under Uvicorn with an ephemeral loopback port. HTTP health passed, anonymous MCP returned 401 and the owner root returned 404. Protected resource and authorization metadata were read through Starlette TestClient.
+         check pelo Uvicorn em porta efêmera local. Saúde HTTP válida, MCP anônimo 401 e raiz administrativa 404. Metadados conferidos via TestClient.
+
+PASS 04  Two synthetic static public clients. Exact callback, scope, state, issuer and resource. Origin and consent checks, incorrect role, rejected plain method, wrong verifier and resource, S256 success, one-use code, refresh rotation, revoked grant and stale bearer denial.
+         Dois clientes públicos fictícios. Retorno exato, escopo, estado, emissor e recurso. Origem e consentimento, papel incorreto, método plain recusado, verificador e recurso errados, sucesso S256, código único, renovação rotativa, revogação e rejeição do acesso anterior.
+
+PASS 05  Project isolation, reviewer restricted to two tools, builder to four. Event scope and improper webhook destinations rejected. One signed synthetic challenge and successful subscription. Exactly one protected project, demo.
+         Isolamento de projeto, duas ferramentas para revisão e quatro para execução. Evento indevido e destinos inválidos recusados. Um desafio assinado e uma inscrição confirmada no projeto demo.
+
+PASS 06  One mission reserved. The synthetic HTTP receiver accepted one POST and returned a fake session receipt. Duplicate submission and duplicate reservation blocked. Builder claim succeeded and submission without evidence failed. Evidence accepted, submission stored and review event committed.
+         Reserva única. Receptor HTTP fictício aceitou um POST e respondeu com recibo simulado. Segundo envio e segunda reserva bloqueados. Tarefa assumida, recusa por falta de evidência, registro de evidência, envio à revisão e evento na transação.
+
+PASS 07  Local signing fixture independently compared webhook headers and body signature. One delivery and one attempt recorded. The fixture invoked review explicitly after inspecting the event. The reviewer approved, the mission reached complete and the two grant revocations invalidated both roles. Subscription disabled. Normal exit.
+         Receptor local conferiu assinatura, corpo e cabeçalhos. Uma entrega e uma tentativa. A simulação chamou a ferramenta de revisão depois de observar o evento. Aprovação gravada, missão concluída, duas concessões revogadas, inscrição desativada e saída normal.
+
+Limits / Limites
+The synthetic fixture drives both clients. It cannot verify OAuth negotiation by a real cloud client, external TLS, Funnel, the current beta, quota, billing, subscription entitlement, native wake, provider callback domain, unattended review, a second PC or the live four-hour window. Use INDEPENDENT-CHECK.txt. Historical results for a different private environment remain separate. This is a single-user text evaluation, with no production availability or security certification.
+
+A simulação exerce os dois papéis. Ainda falta verificar negociação de OAuth pelos clientes em nuvem, HTTPS real, Funnel, versão beta vigente, cotas, cobrança, elegibilidade, despertar nativo, domínio do webhook real, revisão autônoma, segundo PC e duração completa de quatro horas. Use INDEPENDENT-CHECK.txt. A prova histórica pertence a outra instalação. Esta edição serve para ensaio individual de texto e não tem certificação de produção ou de segurança.
+
+Engineering note / Nota técnica
+In development the offline receiver failed to handle the second message type. The corrected fixture verifies both the challenge and review event separately. The native build required an ASGI route adapter and explicit public-client revocation handling. Both changes were tested through the compiled launcher. A separate shell probe of the interactive process timed out once. The same-process TCP probe and startup self-check passed. Repeat from an independent HTTPS client before granting access.
+
+No desenvolvimento, o receptor fictício falhou ao ler o segundo tipo de mensagem. A correção verifica desafio e evento separadamente. A compilação exigiu adaptação de rotas ASGI e revogação explícita para cliente público. Os dois ajustes passaram pelo executável. Uma consulta ao processo interativo por outro console atingiu o tempo limite. O teste TCP no mesmo processo e a autoverificação da inicialização passaram. Repita a verificação por um cliente independente antes de conceder acesso.

@@ -1,0 +1,38 @@
+SEAMLESS 24  |  Independent acceptance / Aceite independente
+Windows x64 • One synthetic task / Uma tarefa fictícia
+
+Use PASS, FAIL or UNKNOWN for each line. STOP at the first missing entitlement.
+Marque PASSOU, FALHOU ou DESCONHECIDO. PARE no primeiro recurso ausente.
+
+[ ] Verify external ZIP digest and every row of SHA256SUMS.txt. Extract into an empty directory. Use a fresh user profile.
+    Confira o hash externo e cada linha de SHA256SUMS.txt. Extraia em pasta vazia. Use perfil novo.
+[ ] Install the locked packages. Check exit 0 and all PASS groups on two runs. Both start at zero with local fixtures.
+    Instale as dependências fixadas. Repita check. Exija saída 0 e todos os PASS duas vezes, começando do zero.
+[ ] Record only OS, runtime versions, plan names and gate results. Keep all IDs and account details private.
+    Registre apenas sistema, versões, nomes dos planos e resultado dos critérios. Guarde identificadores e contas em sigilo.
+[ ] Controller operator, Claude subscriber, reviewer and network are all authorized. Extra usage and top-ups disabled.
+    Operador, assinante Claude, revisor e rede têm autorização. Uso adicional e recargas estão desativados.
+[ ] Verify exact issuer, trusted certificate, protected resource, 401 response, and two distinct consents with registered redirects.
+    Verifique emissor, certificado, recurso protegido, resposta 401 e dois consentimentos com os retornos cadastrados.
+[ ] Builder sees four tools. Reviewer sees two and only task.review_requested for demo. No cross-role permission.
+    Executor vê quatro ferramentas. Revisor vê duas e somente task.review_requested para demo. Verifique a separação dos papéis.
+[ ] Cloud reviewers can use a custom event task and write review_task. The account confirms one subscription after challenge.
+    A tarefa em nuvem pode escutar o evento personalizado e gravar review_task. Confirme uma inscrição após o desafio.
+[ ] Confirm one new dedicated Claude subscription trigger and an included model. Review prompt and objective before SEND.
+    Confira o gatilho novo e exclusivo da assinatura Claude e o modelo incluído. Revise instrução e objetivo antes de SEND.
+[ ] Correlate the operator's one reservation with a single Claude cloud run, claim, evidence, submission and review status.
+    Relacione a reserva a uma execução Claude na nuvem, tarefa assumida, evidência, submissão e estado de revisão.
+[ ] Confirm signed delivery and check independently that the cloud reviewer woke for this event with no manual message or polling.
+    Confira entrega assinada e despertar do revisor na nuvem para o mesmo evento, sem mensagem manual nem consulta periódica.
+[ ] Read the stored review and match the original task. Record approve or request_changes, time, and any manual approvals.
+    Confira a revisão gravada na tarefa original. Registre approve ou request_changes, horário e confirmações humanas.
+[ ] Cancel the event task, check zero, revoke the dedicated trigger, remove both grants, stop the host, verify Funnel is closed.
+    Cancele a tarefa por evento, confira zero, revogue o gatilho, remova as duas conexões, pare o host e confira o fim do Funnel.
+[ ] Confirm no extra charge in both usage dashboards and no new provider session after shutdown.
+    Confira nos dois painéis de consumo a ausência de gasto adicional e de nova sessão após o encerramento.
+
+Classification / Classificação
+LOCAL = offline check only / somente ensaio local
+PARTIAL = any unverified provider step / alguma etapa externa sem confirmação
+CONNECTED = only after independent correlation of one real session, webhook, native wake and decision
+CONECTADO = somente após correlacionar sessão real, webhook, despertar nativo e decisão
